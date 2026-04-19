@@ -1,99 +1,60 @@
-<h1 align="center">Hi, I'm Edgar Ismael López Rosas </h1>
-
-<p align="center">
-  <strong>Mobile Developer | Flutter • Dart • Firebase • Swift</strong><br/>
-  Passionate about creating functional and elegant applications.
-</p>
+# Edgar Ismael López Rosas
+**Mobile Software Engineer | Flutter • Dart • Firebase**
 
 ---
 
-<h1>
-  <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px"/>
-  &nbsp;&nbsp; <span style="font-size:28px;">About Me</span>
-</h1>
+## Professional Profile
 
-- &#128100; My full name is **Edgar Ismael López Rosas** <!--<img src="" width="400" align="right"/>-->
-- :school: I'm currently a fresh Graduate student from **Benemérita Universidad Autónoma de Puebla**
-- :books: My major is **Computer Science Engineering**
-- :earth_asia: I'm living now in **Puebla City, México**
-- :monocle_face: I'm interested in Mobile app developer, Numismatics, Gardens, Music and History
-- :sunglasses: My quote is ***"Keep building myself: sometimes with steady steps, sometimes with doubts, but always moving forward."*** 
-- :ok_hand: Fun fact: I think better at night &#127769;
+* **Background:** Computer Science Engineer (BUAP) based in Puebla, Mexico.
+* **Specialization:** Cross-platform mobile development with a focus on real-time data architectures and high-performance UI.
+* **Workflow:** Full-stack mobile development using Visual Studio Code and Xcode for native iOS/iPadOS optimization.
+* **Current Focus:** Developing *Skippy Treasure Tracker*, a mobile game centered on real-time state management and dynamic logic via Flame Engine.
+* **Habits:** High-performance cognitive work and coding during night cycles.
 
-<h1>
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px"/>
-  &nbsp;&nbsp; <span style="font-size:28px;">Tech Stack</span>
-</h1>
+---
 
-**Mobile & Frontend**
+## Technical Stack
 
+**Mobile & Game Engines**
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />&nbsp;&nbsp; 
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Flame_Engine-FF5722?style=for-the-badge&logo=flame&logoColor=white" />&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
 
-**Backend & Cloud**
-
+**Backend & Infrastructure**
 <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black" />&nbsp;&nbsp;
-
-**Database**
-
 <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />
 
-**Tools**
-
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" />&nbsp;&nbsp;
-
-**IDE's**
-
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />&nbsp;&nbsp;
+**Engineering Tools**
 <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white" />&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=whitee" />&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
 
 ---
 
 ## Featured Projects
 
-### **Exams App**
-Mobile application to create, manage, and solve dynamic exams with customizable questions and answers.
+### UNLUCKY (In Active Development)
+A narrative-driven life simulator using real-world socioeconomic data to calculate risk vectors.
+* **Focus:** Riverpod State Management, Native i18n (.arb), Probability Engines.
 
-**Key Features:**
-- Unlimited questions  
-- Dynamic answers  
-- Real-time results  
-- Firebase integration
+### Mex Bridge
+Corporate iPad application for real estate management and inter-departmental synchronization.
+* **Focus:** iPadOS Optimization, Cloud Firestore, Role-Based Access Control (RBAC).
 
----
+### Intelliafy
+EdTech platform for dynamic exam creation and real-time candidate evaluation.
+* **Focus:** Firebase Suite, Provider, Clean Architecture Patterns.
 
-### **MexBridge**
-Mobile platform with user and admin roles to manage information, permissions, and operations.
-
-**Includes:**
-- Firebase Login  
-- Role-based screens  
-- Custom UI components
+> **[Access Technical Portfolio](https://github.com/EdgarLopezMX/mobile-app-portfolio-)**
+*Detailed architecture overviews, video demos, and source code.*
 
 ---
 
-### &nbsp;GitHub Analytics
+## Contact & Links
 
-<p align="center">
-<a href="https://github.com/EdgarLopezMX">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=EdgarLopezMX&show_icons=true&theme=default&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdgarLopezMX&layout=compact&hide_border=true" />
-</a>
-</p>
-
----
-
-## Contact
-
-- GitHub: **@EdgarLopezMX**  
-- Email: **Edgar.LopezRosas@hotmail.com**
-
----
-
-*Thank you for visiting my profile.*
+* **LinkedIn:** [Edgar Ismael López Rosas](https://www.linkedin.com/in/edgar-ismael-lópez-rosas-118328191)
+* **Email:** [Edgar.LopezRosas@hotmail.com](mailto:Edgar.LopezRosas@hotmail.com)
+* **GitHub:** [@EdgarLopezMX](https://github.com/EdgarLopezMX)
+* **Resume:** [Download PDF Here](https://github.com/EdgarLopezMX/mobile-app-portfolio-/blob/main/Edgar_Lopez_CV.pdf)
