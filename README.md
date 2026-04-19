@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Edgar Ismael López Rosas 👋</h1>
+<h1 align="center">Hi, I'm Edgar Ismael López Rosas </h1>
 
 <p align="center">
   <strong>Mobile Developer | Flutter • Dart • Firebase • Swift</strong><br/>
@@ -55,9 +55,9 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔹 **Exams App**
+### **Exams App**
 Mobile application to create, manage, and solve dynamic exams with customizable questions and answers.
 
 **Key Features:**
@@ -68,17 +68,7 @@ Mobile application to create, manage, and solve dynamic exams with customizable 
 
 ---
 
-### 🔹 **Tracker Diary**
-A smart diary app to record activities, moods, and personal notes with a smooth and clean UI.
-
-**Includes:**
-- Soft animations  
-- Firebase Auth  
-- User data management
-
----
-
-### 🔹 **MexBridge**
+### **MexBridge**
 Mobile platform with user and admin roles to manage information, permissions, and operations.
 
 **Includes:**
@@ -88,7 +78,7 @@ Mobile platform with user and admin roles to manage information, permissions, an
 
 ---
 
-### ⚙️ &nbsp;GitHub Analytics
+### &nbsp;GitHub Analytics
 
 <p align="center">
 <a href="https://github.com/EdgarLopezMX">
@@ -99,11 +89,11 @@ Mobile platform with user and admin roles to manage information, permissions, an
 
 ---
 
-## 🤝 Contact
+## Contact
 
 - GitHub: **@EdgarLopezMX**  
 - Email: **Edgar.LopezRosas@hotmail.com**
 
 ---
 
-⭐ *Thank you for visiting my profile.*
+*Thank you for visiting my profile.*
